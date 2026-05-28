@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Haven | Fruits</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Fruit Haven</a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="fruits.html">Fruits</a></li>
+            <li><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="order-history.html">Orders</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h1>Our Fruit Collection</h1>
+        <p>Browse our freshest fruits and add what you love to your cart.</p>
+        <label for="fruit-search"><strong>Search Fruits</strong></label>
+        <input id="fruit-search" type="text" placeholder="Type fruit name..." />
+      </section>
+      <section style="margin-top: 1rem">
+        <div id="all-fruits" class="grid"></div>
+        <p id="fruit-empty-state" class="panel" hidden>No fruits match your search.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Fruit Haven. Freshness in every bite.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

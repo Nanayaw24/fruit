@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Haven | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Fruit Haven</a>
+        <nav>
+          <ul>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="order-history.html">Orders</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-card">
+          <h1>Fresh Fruits Delivered with Care</h1>
+          <p>
+            Welcome to Fruit Haven, your elegant fruit shop with premium quality produce.
+            Pick your favorites and add them to cart in seconds.
+          </p>
+          <a class="btn btn-primary" href="fruits.html">Shop Now</a>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=1000&q=80"
+          alt="Assorted fresh fruits"
+        />
+      </section>
+
+      <section>
+        <h2>Featured Fruits</h2>
+        <p>Your top picks for this week.</p>
+        <div id="featured-fruits" class="grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Fruit Haven. Freshness in every bite.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

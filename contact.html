@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Haven | Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Fruit Haven</a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="order-history.html">Orders</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="notice" class="notice" hidden></section>
+      <section class="hero">
+        <div class="panel">
+          <h1>Contact Us</h1>
+          <p>Have a question or special order request? Send us a message.</p>
+          <form id="contact-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn btn-secondary">Send Message</button>
+          </form>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80"
+          alt="Fresh mixed fruits in bowl"
+        />
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Fruit Haven. Freshness in every bite.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

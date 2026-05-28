@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Haven | Order History</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Fruit Haven</a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a class="active" href="order-history.html">Orders</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h1>Checkout Order History</h1>
+        <p>View all orders placed through checkout.</p>
+      </section>
+
+      <section id="order-history-list" class="order-history-grid" style="margin-top: 1rem"></section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Fruit Haven. Freshness in every bite.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
